@@ -109,21 +109,6 @@ lake build
 
 > **Note on MNIST dataset:** Scripts `run_fl_collision.py`, `run_e12_clean.py`, and `e8_scale_attacks.py` automatically fetch MNIST `.gz` files into `data/` on first run if not already present.
 
----
-
-## Citation
-
-If you find this work or artifact useful, please cite:
-
-```bibtex
-@article{nilsa2026,
-  title   = {{NILSA}: Verifiable Secure Aggregation via Sound Lookup Arguments over Rings with Nilpotents},
-  author  = {NILSA Authors},
-  journal = {Manuscript under review},
-  year    = {2026},
-  url     = {https://github.com/JueeeX/NILSA}
-}
-```
 
 ## License
 
