@@ -1,0 +1,23 @@
+{
+ "n": 100,
+ "dim": 197,
+ "trials": 20,
+ "mal_per_round": 10,
+ "agg_cancel_all": true,
+ "A1": {
+  "tests": 100,
+  "naive_accept": 100,
+  "fixed_accept": 0
+ },
+ "A2": {
+  "tests": 100,
+  "fixed_reject": 100
+ },
+ "B1": {
+  "rounds": 10,
+  "mean_dev_median": 51.0,
+  "mean_dev_max": 51,
+  "med_dev_median": 256.0,
+  "med_dev_max": 334
+ }
+}

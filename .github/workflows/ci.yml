@@ -1,0 +1,32 @@
+name: NILSA Artifact CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build C11 and Rust 2021 compiled cores
+        run: |
+          gcc --version
+          rustc --version
+          make all
+
+      - name: Run 3-way bitwise verification and quick artifact checks
+        run: python3 experiments/run_quick_verify.py
+
+      - name: Smoke-test compiled C11 and Rust bench CLI
+        run: |
+          ./bin/ringlookup_tifs_c bench nilsa_min 1000 4
+          ./bin/ringlookup_tifs_c bench nilsa_canon 1000 4
+          ./bin/ringlookup_tifs_rs bench nilsa_min 1000 4
+          ./bin/ringlookup_tifs_rs bench nilsa_canon 1000 4
+
+      - name: Verify Theorem 2 small-ring invariants
+        run: python3 experiments/b2_invariants.py

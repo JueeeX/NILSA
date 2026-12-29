@@ -1,0 +1,112 @@
+{
+  "kappa_1": {
+    "runs": [
+      {
+        "train_med": 1.434,
+        "decomp_med": 0.068,
+        "commit_med": 5.209,
+        "verify_med": 4.822,
+        "e2e_med": 11.704,
+        "e2e_rounds": [
+          11.247,
+          11.268,
+          11.818,
+          11.704,
+          11.743
+        ]
+      },
+      {
+        "train_med": 1.229,
+        "decomp_med": 0.069,
+        "commit_med": 4.963,
+        "verify_med": 4.994,
+        "e2e_med": 11.242,
+        "e2e_rounds": [
+          10.745,
+          11.242,
+          11.042,
+          11.794,
+          13.107
+        ]
+      },
+      {
+        "train_med": 1.267,
+        "decomp_med": 0.056,
+        "commit_med": 4.988,
+        "verify_med": 5.24,
+        "e2e_med": 12.3,
+        "e2e_rounds": [
+          11.241,
+          13.03,
+          13.643,
+          12.3,
+          11.186
+        ]
+      }
+    ],
+    "train_median_s": 1.267,
+    "decomp_median_s": 0.068,
+    "commit_median_s": 4.988,
+    "verify_median_s": 4.994,
+    "e2e_median_s": 11.704,
+    "e2e_range_s": [
+      11.242,
+      12.3
+    ]
+  },
+  "kappa_4": {
+    "runs": [
+      {
+        "train_med": 1.533,
+        "decomp_med": 0.055,
+        "commit_med": 5.149,
+        "verify_med": 5.558,
+        "e2e_med": 12.798,
+        "e2e_rounds": [
+          12.917,
+          12.354,
+          13.717,
+          12.798,
+          11.643
+        ]
+      },
+      {
+        "train_med": 1.606,
+        "decomp_med": 0.07,
+        "commit_med": 6.368,
+        "verify_med": 6.263,
+        "e2e_med": 14.149,
+        "e2e_rounds": [
+          12.912,
+          14.832,
+          14.149,
+          14.53,
+          13.823
+        ]
+      },
+      {
+        "train_med": 1.649,
+        "decomp_med": 0.073,
+        "commit_med": 5.631,
+        "verify_med": 6.23,
+        "e2e_med": 13.643,
+        "e2e_rounds": [
+          13.794,
+          14.652,
+          13.608,
+          13.08,
+          13.643
+        ]
+      }
+    ],
+    "train_median_s": 1.606,
+    "decomp_median_s": 0.07,
+    "commit_median_s": 5.631,
+    "verify_median_s": 6.23,
+    "e2e_median_s": 13.643,
+    "e2e_range_s": [
+      12.798,
+      14.149
+    ]
+  }
+}

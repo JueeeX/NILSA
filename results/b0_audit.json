@@ -1,0 +1,2476 @@
+[
+ {
+  "name": "F2[X]/(X^2)",
+  "n": 4,
+  "char": 2,
+  "units": 2,
+  "nilpotents": 2,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 1,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   12,
+   0
+  ],
+  "exp2_N2": [
+   14,
+   14,
+   12
+  ]
+ },
+ {
+  "name": "F2[X]/(X^2+1)",
+  "n": 4,
+  "char": 2,
+  "units": 2,
+  "nilpotents": 2,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 3,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   12,
+   0
+  ],
+  "exp2_N2": [
+   14,
+   14,
+   12
+  ]
+ },
+ {
+  "name": "F2[X]/(X^2+X)",
+  "n": 4,
+  "char": 2,
+  "units": 1,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   12,
+   4
+  ],
+  "exp2_N2": [
+   14,
+   14,
+   0
+  ]
+ },
+ {
+  "name": "F2[X]/(X^2+X+1)",
+  "n": 4,
+  "char": 2,
+  "units": 3,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   12,
+   0
+  ],
+  "exp2_N2": [
+   14,
+   14,
+   0
+  ]
+ },
+ {
+  "name": "F2[X]/(X^3)",
+  "n": 8,
+  "char": 2,
+  "units": 4,
+  "nilpotents": 4,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 1,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   168,
+   16
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   92
+  ]
+ },
+ {
+  "name": "F2[X]/((X+1)^3)",
+  "n": 8,
+  "char": 2,
+  "units": 4,
+  "nilpotents": 4,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 5,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   168,
+   16
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   92
+  ]
+ },
+ {
+  "name": "F2[X]/(X^3+1)",
+  "n": 8,
+  "char": 2,
+  "units": 3,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   168,
+   24
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   0
+  ]
+ },
+ {
+  "name": "F2[X]/(X^3+X+1)",
+  "n": 8,
+  "char": 2,
+  "units": 7,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   168,
+   0
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2)",
+  "n": 9,
+  "char": 3,
+  "units": 6,
+  "nilpotents": 3,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 1,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   252,
+   9
+  ],
+  "exp2_N2": [
+   129,
+   126,
+   126
+  ]
+ },
+ {
+  "name": "F3[X]/((X+1)^2)",
+  "n": 9,
+  "char": 3,
+  "units": 6,
+  "nilpotents": 3,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 4,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   252,
+   9
+  ],
+  "exp2_N2": [
+   129,
+   126,
+   126
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2+X+2)",
+  "n": 9,
+  "char": 3,
+  "units": 8,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   252,
+   0
+  ],
+  "exp2_N2": [
+   129,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2+X)",
+  "n": 9,
+  "char": 3,
+  "units": 4,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   252,
+   36
+  ],
+  "exp2_N2": [
+   129,
+   96,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2+1)",
+  "n": 9,
+  "char": 3,
+  "units": 8,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   252,
+   0
+  ],
+  "exp2_N2": [
+   129,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "GR(4,2)=Z4[X]/(X^2+X+1)",
+  "n": 16,
+  "char": 4,
+  "units": 12,
+  "nilpotents": 4,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 2,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   1680,
+   48
+  ],
+  "exp2_N2": [
+   696,
+   696,
+   696
+  ]
+ },
+ {
+  "name": "GR(9,2)=Z9[X]/(X^2+1)",
+  "n": 81,
+  "char": 9,
+  "units": 72,
+  "nilpotents": 9,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 3,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_2",
+  "n": 2,
+  "char": 2,
+  "units": 1,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   0,
+   0
+  ],
+  "exp2_N2": [
+   3,
+   2,
+   0
+  ]
+ },
+ {
+  "name": "Z_3",
+  "n": 3,
+  "char": 3,
+  "units": 2,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   3,
+   0
+  ],
+  "exp2_N2": [
+   7,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_4",
+  "n": 4,
+  "char": 4,
+  "units": 2,
+  "nilpotents": 2,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 2,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   12,
+   0
+  ],
+  "exp2_N2": [
+   14,
+   12,
+   12
+  ],
+  "exp3": {
+   "p": 2,
+   "N2_same": true,
+   "N3_same": true
+  }
+ },
+ {
+  "name": "Z_5",
+  "n": 5,
+  "char": 5,
+  "units": 4,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   30,
+   0
+  ],
+  "exp2_N2": [
+   25,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_6",
+  "n": 6,
+  "char": 6,
+  "units": 2,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   60,
+   12
+  ],
+  "exp2_N2": [
+   41,
+   38,
+   0
+  ]
+ },
+ {
+  "name": "Z_7",
+  "n": 7,
+  "char": 7,
+  "units": 6,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   105,
+   0
+  ],
+  "exp2_N2": [
+   63,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_8",
+  "n": 8,
+  "char": 8,
+  "units": 4,
+  "nilpotents": 4,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 4,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   168,
+   16
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   92
+  ]
+ },
+ {
+  "name": "Z_9",
+  "n": 9,
+  "char": 9,
+  "units": 6,
+  "nilpotents": 3,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 3,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   252,
+   9
+  ],
+  "exp2_N2": [
+   129,
+   126,
+   126
+  ],
+  "exp3": {
+   "p": 3,
+   "N2_same": true,
+   "N3_same": true
+  }
+ },
+ {
+  "name": "Z_10",
+  "n": 10,
+  "char": 10,
+  "units": 4,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   360,
+   40
+  ],
+  "exp2_N2": [
+   175,
+   170,
+   0
+  ]
+ },
+ {
+  "name": "Z_11",
+  "n": 11,
+  "char": 11,
+  "units": 10,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   495,
+   0
+  ],
+  "exp2_N2": [
+   231,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_12",
+  "n": 12,
+  "char": 12,
+  "units": 4,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 6,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   660,
+   72
+  ],
+  "exp2_N2": [
+   298,
+   292,
+   292
+  ]
+ },
+ {
+  "name": "Z_13",
+  "n": 13,
+  "char": 13,
+  "units": 12,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   858,
+   0
+  ],
+  "exp2_N2": [
+   377,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_14",
+  "n": 14,
+  "char": 14,
+  "units": 6,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   1092,
+   84
+  ],
+  "exp2_N2": [
+   469,
+   462,
+   0
+  ]
+ },
+ {
+  "name": "Z_15",
+  "n": 15,
+  "char": 15,
+  "units": 8,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   1365,
+   120
+  ],
+  "exp2_N2": [
+   575,
+   480,
+   0
+  ]
+ },
+ {
+  "name": "Z_16",
+  "n": 16,
+  "char": 16,
+  "units": 8,
+  "nilpotents": 8,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 4,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   1680,
+   96
+  ],
+  "exp2_N2": [
+   696,
+   696,
+   696
+  ]
+ },
+ {
+  "name": "Z_17",
+  "n": 17,
+  "char": 17,
+  "units": 16,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   2040,
+   0
+  ],
+  "exp2_N2": [
+   833,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_18",
+  "n": 18,
+  "char": 18,
+  "units": 6,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 6,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   2448,
+   198
+  ],
+  "exp2_N2": [
+   987,
+   987,
+   981
+  ]
+ },
+ {
+  "name": "Z_19",
+  "n": 19,
+  "char": 19,
+  "units": 18,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   2907,
+   0
+  ],
+  "exp2_N2": [
+   1159,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_20",
+  "n": 20,
+  "char": 20,
+  "units": 8,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 10,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   3420,
+   240
+  ],
+  "exp2_N2": [
+   1350,
+   1340,
+   1340
+  ]
+ },
+ {
+  "name": "Z_21",
+  "n": 21,
+  "char": 21,
+  "units": 12,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   3990,
+   252
+  ],
+  "exp2_N2": [
+   1561,
+   1344,
+   0
+  ]
+ },
+ {
+  "name": "Z_22",
+  "n": 22,
+  "char": 22,
+  "units": 10,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   4620,
+   220
+  ],
+  "exp2_N2": [
+   1793,
+   1782,
+   0
+  ]
+ },
+ {
+  "name": "Z_23",
+  "n": 23,
+  "char": 23,
+  "units": 22,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   5313,
+   0
+  ],
+  "exp2_N2": [
+   2047,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_24",
+  "n": 24,
+  "char": 24,
+  "units": 8,
+  "nilpotents": 4,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 12,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   6072,
+   576
+  ],
+  "exp2_N2": [
+   2324,
+   2324,
+   2324
+  ]
+ },
+ {
+  "name": "Z_25",
+  "n": 25,
+  "char": 25,
+  "units": 20,
+  "nilpotents": 5,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 5,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   6900,
+   150
+  ],
+  "exp2_N2": [
+   2625,
+   2625,
+   2625
+  ],
+  "exp3": {
+   "p": 5,
+   "N2_same": true,
+   "N3_same": true
+  }
+ },
+ {
+  "name": "Z_26",
+  "n": 26,
+  "char": 26,
+  "units": 12,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   7800,
+   312
+  ],
+  "exp2_N2": [
+   2951,
+   2938,
+   0
+  ]
+ },
+ {
+  "name": "Z_27",
+  "n": 27,
+  "char": 27,
+  "units": 18,
+  "nilpotents": 9,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 9,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   351
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "Z_28",
+  "n": 28,
+  "char": 28,
+  "units": 12,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 14,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   9828,
+   504
+  ],
+  "exp2_N2": [
+   3682,
+   3668,
+   3668
+  ]
+ },
+ {
+  "name": "Z_29",
+  "n": 29,
+  "char": 29,
+  "units": 28,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   10962,
+   0
+  ],
+  "exp2_N2": [
+   4089,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_30",
+  "n": 30,
+  "char": 30,
+  "units": 8,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   12180,
+   1140
+  ],
+  "exp2_N2": [
+   4525,
+   4510,
+   0
+  ]
+ },
+ {
+  "name": "Z_31",
+  "n": 31,
+  "char": 31,
+  "units": 30,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   13485,
+   0
+  ],
+  "exp2_N2": [
+   4991,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z_32",
+  "n": 32,
+  "char": 32,
+  "units": 16,
+  "nilpotents": 16,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 8,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   14880,
+   704
+  ],
+  "exp2_N2": [
+   5488,
+   5488,
+   5488
+  ]
+ },
+ {
+  "name": "Z_33",
+  "n": 33,
+  "char": 33,
+  "units": 20,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_34",
+  "n": 34,
+  "char": 34,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_35",
+  "n": 35,
+  "char": 35,
+  "units": 24,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_36",
+  "n": 36,
+  "char": 36,
+  "units": 12,
+  "nilpotents": 6,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 6,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_37",
+  "n": 37,
+  "char": 37,
+  "units": 36,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_38",
+  "n": 38,
+  "char": 38,
+  "units": 18,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_39",
+  "n": 39,
+  "char": 39,
+  "units": 24,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_40",
+  "n": 40,
+  "char": 40,
+  "units": 16,
+  "nilpotents": 4,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 20,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_41",
+  "n": 41,
+  "char": 41,
+  "units": 40,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_42",
+  "n": 42,
+  "char": 42,
+  "units": 12,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_43",
+  "n": 43,
+  "char": 43,
+  "units": 42,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_44",
+  "n": 44,
+  "char": 44,
+  "units": 20,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 22,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_45",
+  "n": 45,
+  "char": 45,
+  "units": 24,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 15,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_46",
+  "n": 46,
+  "char": 46,
+  "units": 22,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_47",
+  "n": 47,
+  "char": 47,
+  "units": 46,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_48",
+  "n": 48,
+  "char": 48,
+  "units": 16,
+  "nilpotents": 8,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 12,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_49",
+  "n": 49,
+  "char": 49,
+  "units": 42,
+  "nilpotents": 7,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 7,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_50",
+  "n": 50,
+  "char": 50,
+  "units": 20,
+  "nilpotents": 5,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 10,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_51",
+  "n": 51,
+  "char": 51,
+  "units": 32,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_52",
+  "n": 52,
+  "char": 52,
+  "units": 24,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 26,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_53",
+  "n": 53,
+  "char": 53,
+  "units": 52,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_54",
+  "n": 54,
+  "char": 54,
+  "units": 18,
+  "nilpotents": 9,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 18,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_55",
+  "n": 55,
+  "char": 55,
+  "units": 40,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_56",
+  "n": 56,
+  "char": 56,
+  "units": 24,
+  "nilpotents": 4,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 28,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_57",
+  "n": 57,
+  "char": 57,
+  "units": 36,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_58",
+  "n": 58,
+  "char": 58,
+  "units": 28,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_59",
+  "n": 59,
+  "char": 59,
+  "units": 58,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_60",
+  "n": 60,
+  "char": 60,
+  "units": 16,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 30,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_61",
+  "n": 61,
+  "char": 61,
+  "units": 60,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_62",
+  "n": 62,
+  "char": 62,
+  "units": 30,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null
+ },
+ {
+  "name": "Z_63",
+  "n": 63,
+  "char": 63,
+  "units": 36,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 21,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z_64",
+  "n": 64,
+  "char": 64,
+  "units": 32,
+  "nilpotents": 32,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 8,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "F2[X]/(X)",
+  "n": 2,
+  "char": 2,
+  "units": 1,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   0,
+   0
+  ],
+  "exp2_N2": [
+   3,
+   2,
+   0
+  ]
+ },
+ {
+  "name": "F2[X]/(X+1)",
+  "n": 2,
+  "char": 2,
+  "units": 1,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   0,
+   0
+  ],
+  "exp2_N2": [
+   3,
+   2,
+   0
+  ]
+ },
+ {
+  "name": "F2[X]/(X^3+X^2)",
+  "n": 8,
+  "char": 2,
+  "units": 2,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 3,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   168,
+   24
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   88
+  ]
+ },
+ {
+  "name": "F2[X]/(X^3+X)",
+  "n": 8,
+  "char": 2,
+  "units": 2,
+  "nilpotents": 2,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 3,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   168,
+   24
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   88
+  ]
+ },
+ {
+  "name": "F2[X]/(X^3+X^2+X)",
+  "n": 8,
+  "char": 2,
+  "units": 3,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   168,
+   24
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   0
+  ]
+ },
+ {
+  "name": "F2[X]/(X^3+X^2+1)",
+  "n": 8,
+  "char": 2,
+  "units": 7,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   168,
+   0
+  ],
+  "exp2_N2": [
+   92,
+   92,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X)",
+  "n": 3,
+  "char": 3,
+  "units": 2,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   3,
+   0
+  ],
+  "exp2_N2": [
+   7,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X+1)",
+  "n": 3,
+  "char": 3,
+  "units": 2,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   3,
+   0
+  ],
+  "exp2_N2": [
+   7,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X+2)",
+  "n": 3,
+  "char": 3,
+  "units": 2,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   3,
+   0
+  ],
+  "exp2_N2": [
+   7,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2+2X)",
+  "n": 9,
+  "char": 3,
+  "units": 4,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   252,
+   36
+  ],
+  "exp2_N2": [
+   129,
+   96,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2+X+1)",
+  "n": 9,
+  "char": 3,
+  "units": 6,
+  "nilpotents": 3,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 5,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   252,
+   9
+  ],
+  "exp2_N2": [
+   129,
+   126,
+   126
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2+2)",
+  "n": 9,
+  "char": 3,
+  "units": 4,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   252,
+   36
+  ],
+  "exp2_N2": [
+   129,
+   96,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^2+2X+2)",
+  "n": 9,
+  "char": 3,
+  "units": 8,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   252,
+   0
+  ],
+  "exp2_N2": [
+   129,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3)",
+  "n": 27,
+  "char": 3,
+  "units": 18,
+  "nilpotents": 9,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 1,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   351
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2)",
+  "n": 27,
+  "char": 3,
+  "units": 12,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 4,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   567
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2)",
+  "n": 27,
+  "char": 3,
+  "units": 12,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 5,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   567
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+X)",
+  "n": 27,
+  "char": 3,
+  "units": 12,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 5,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   567
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+X)",
+  "n": 27,
+  "char": 3,
+  "units": 12,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 4,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   567
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X)",
+  "n": 27,
+  "char": 3,
+  "units": 8,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   972
+  ],
+  "exp2_N2": [
+   3303,
+   3168,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+2X)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+2X)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+1)",
+  "n": 27,
+  "char": 3,
+  "units": 18,
+  "nilpotents": 9,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 16,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   351
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+1)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+1)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X+1)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+X+1)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+X+1)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X+1)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+2X+1)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+2X+1)",
+  "n": 27,
+  "char": 3,
+  "units": 12,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 11,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   567
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2)",
+  "n": 27,
+  "char": 3,
+  "units": 18,
+  "nilpotents": 9,
+  "field": false,
+  "local": true,
+  "reduced": false,
+  "c1": {
+   "t": 13,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   351
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+2)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+2)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X+2)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+X+2)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+X+2)",
+  "n": 27,
+  "char": 3,
+  "units": 16,
+  "nilpotents": 1,
+  "field": false,
+  "local": false,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   432
+  ],
+  "exp2_N2": [
+   3303,
+   2880,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X+2)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+X^2+2X+2)",
+  "n": 27,
+  "char": 3,
+  "units": 12,
+  "nilpotents": 3,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 11,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   8775,
+   567
+  ],
+  "exp2_N2": [
+   3303,
+   3294,
+   3294
+  ]
+ },
+ {
+  "name": "F3[X]/(X^3+2X^2+2X+2)",
+  "n": 27,
+  "char": 3,
+  "units": 26,
+  "nilpotents": 1,
+  "field": true,
+  "local": true,
+  "reduced": true,
+  "c1": null,
+  "exp1": [
+   8775,
+   0
+  ],
+  "exp2_N2": [
+   3303,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "Z4[X]/(X^2+1)",
+  "n": 16,
+  "char": 4,
+  "units": 4,
+  "nilpotents": 4,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 2,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true,
+  "exp1": [
+   1680,
+   144
+  ],
+  "exp2_N2": [
+   696,
+   696,
+   696
+  ]
+ },
+ {
+  "name": "Z4[X]/(X^4+1)",
+  "n": 256,
+  "char": 4,
+  "units": 64,
+  "nilpotents": 64,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 2,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z8[X]/(X^2+1)",
+  "n": 64,
+  "char": 8,
+  "units": 16,
+  "nilpotents": 16,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 4,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ },
+ {
+  "name": "Z16[X]/(X^2+1)",
+  "n": 256,
+  "char": 16,
+  "units": 64,
+  "nilpotents": 64,
+  "field": false,
+  "local": false,
+  "reduced": false,
+  "c1": {
+   "t": 4,
+   "moment_equal": true,
+   "units_ok": true,
+   "residue_preserved": true,
+   "tagged_ok": true
+  },
+  "c1_ok": true
+ }
+]

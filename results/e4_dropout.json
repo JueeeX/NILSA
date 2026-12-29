@@ -1,0 +1,59 @@
+{
+ "n": 100,
+ "t": 10,
+ "dim": 197,
+ "rounds_per_rate": 3,
+ "rates": [
+  0,
+  10,
+  30,
+  50,
+  90,
+  95
+ ],
+ "results": {
+  "0": {
+   "rounds": 3,
+   "recon_success_rounds": 3,
+   "aggregate_correct_rounds": 3,
+   "server_reconstructions_per_round": 0,
+   "comm_bytes_per_round": 8077600
+  },
+  "10": {
+   "rounds": 3,
+   "recon_success_rounds": 3,
+   "aggregate_correct_rounds": 3,
+   "server_reconstructions_per_round": 900,
+   "comm_bytes_per_round": 8061840
+  },
+  "30": {
+   "rounds": 3,
+   "recon_success_rounds": 3,
+   "aggregate_correct_rounds": 3,
+   "server_reconstructions_per_round": 2100,
+   "comm_bytes_per_round": 8030320
+  },
+  "50": {
+   "rounds": 3,
+   "recon_success_rounds": 3,
+   "aggregate_correct_rounds": 3,
+   "server_reconstructions_per_round": 2500,
+   "comm_bytes_per_round": 7998800
+  },
+  "90": {
+   "rounds": 3,
+   "recon_success_rounds": 3,
+   "aggregate_correct_rounds": 3,
+   "server_reconstructions_per_round": 900,
+   "comm_bytes_per_round": 7935760
+  },
+  "95": {
+   "rounds": 3,
+   "recon_success_rounds": 0,
+   "aggregate_correct_rounds": 0,
+   "server_reconstructions_per_round": 0,
+   "comm_bytes_per_round": 7923940
+  }
+ },
+ "all_ok": false
+}

@@ -1,0 +1,137 @@
+{
+ "p": 2130706433,
+ "table_n": 256,
+ "sample": 500,
+ "schemes": {
+  "naive_ring": {
+   "prover_per_q": {
+    "fp_mul": 0.0,
+    "fp_sqr": 0.0,
+    "fp2_mul": 0.0,
+    "fp2_sqr": 0.0,
+    "fp2_inv": 0.0,
+    "fp_pow": 0.0,
+    "zn_mul": 0.0,
+    "zn_sqr": 0.0,
+    "zn_inv": 1.0,
+    "zn_pow": 0.0
+   },
+   "cons": 0,
+   "pe": 0
+  },
+  "field_ident": {
+   "prover_per_q": {
+    "fp_mul": 0.0,
+    "fp_sqr": 0.0,
+    "fp2_mul": 38.0,
+    "fp2_sqr": 62.0,
+    "fp2_inv": 1.0,
+    "fp_pow": 0.0,
+    "zn_mul": 0.0,
+    "zn_sqr": 0.0,
+    "zn_inv": 0.0,
+    "zn_pow": 0.0
+   },
+   "cons": 0,
+   "pe": 0
+  },
+  "c3_teich": {
+   "prover_per_q": {
+    "fp_mul": 0.0,
+    "fp_sqr": 0.0,
+    "fp2_mul": 38.0,
+    "fp2_sqr": 62.0,
+    "fp2_inv": 1.0,
+    "fp_pow": 0.0,
+    "zn_mul": 8.0,
+    "zn_sqr": 31.0,
+    "zn_inv": 0.0,
+    "zn_pow": 1.0
+   },
+   "cons": 3,
+   "pe": 2
+  },
+  "coord_split": {
+   "prover_per_q": {
+    "fp_mul": 0.0,
+    "fp_sqr": 0.0,
+    "fp2_mul": 76.0,
+    "fp2_sqr": 124.0,
+    "fp2_inv": 2.0,
+    "fp_pow": 0.0,
+    "zn_mul": 0.0,
+    "zn_sqr": 0.0,
+    "zn_inv": 0.0,
+    "zn_pow": 0.0
+   },
+   "cons": 0,
+   "pe": 0
+  },
+  "bitdecomp": {
+   "prover_per_q": {
+    "fp_mul": 62.0,
+    "fp_sqr": 0.0,
+    "fp2_mul": 0.0,
+    "fp2_sqr": 0.0,
+    "fp2_inv": 0.0,
+    "fp_pow": 0.0,
+    "zn_mul": 0.0,
+    "zn_sqr": 0.0,
+    "zn_inv": 0.0,
+    "zn_pow": 0.0
+   },
+   "cons": 63,
+   "pe": 62
+  }
+ },
+ "verifier": {
+  "naive_ring": {
+   "inv_per_q": 0.0,
+   "zn_pow_per_q": 0.0,
+   "fp_pow_per_q": 0.0,
+   "inv_table_round": 0,
+   "zn_inv_table_round": 256,
+   "zn_mul_per_q": 0.0,
+   "zn_sqr_per_q": 0.0
+  },
+  "field_ident": {
+   "inv_per_q": 1.0,
+   "zn_pow_per_q": 0.0,
+   "fp_pow_per_q": 0.0,
+   "inv_table_round": 256,
+   "zn_inv_table_round": 0,
+   "zn_mul_per_q": 0.0,
+   "zn_sqr_per_q": 0.0
+  },
+  "c3_teich": {
+   "inv_per_q": 1.0,
+   "zn_pow_per_q": 2.0,
+   "fp_pow_per_q": 1.0,
+   "inv_table_round": 256,
+   "zn_inv_table_round": 0,
+   "zn_mul_per_q": 16.0,
+   "zn_sqr_per_q": 62.0
+  },
+  "coord_split": {
+   "inv_per_q": 2.0,
+   "zn_pow_per_q": 0.0,
+   "fp_pow_per_q": 0.0,
+   "inv_table_round": 512,
+   "zn_inv_table_round": 0,
+   "zn_mul_per_q": 0.0,
+   "zn_sqr_per_q": 0.0
+  }
+ },
+ "anchors": {
+  "rofl": [
+   "157/154s proof creation @262k strong client",
+   "19-20s per client server verify @262k",
+   "390ms@262k 464ms@524k server dlog"
+  ],
+  "acorn": [
+   "6.65/18.81/100.33/519.92 s L2 Round (n=500, incl training)",
+   "5.68/11.20/77.97/29.13 MB Total"
+  ],
+  "verified": "pdftotext 2026-11-26"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "n": 100,
+ "limb": 8,
+ "ss_per_client": 79200,
+ "table1": {
+  "MNIST": {
+   "dim": 19000,
+   "upload": 7600000,
+   "proof": 304000,
+   "challenge": 8,
+   "ss": 7920000,
+   "correction": 760000,
+   "total": 16584008
+  },
+  "CIFAR-10 S": {
+   "dim": 62000,
+   "upload": 24800000,
+   "proof": 992000,
+   "challenge": 8,
+   "ss": 7920000,
+   "correction": 2480000,
+   "total": 36192008
+  },
+  "CIFAR-10 L": {
+   "dim": 273000,
+   "upload": 109200000,
+   "proof": 4368000,
+   "challenge": 8,
+   "ss": 7920000,
+   "correction": 10920000,
+   "total": 132408008
+  },
+  "Shakespeare": {
+   "dim": 818000,
+   "upload": 327200000,
+   "proof": 13088000,
+   "challenge": 8,
+   "ss": 7920000,
+   "correction": 32720000,
+   "total": 380928008
+  }
+ },
+ "table2": {
+  "naive_ring": {
+   "bytes_per_query": 0,
+   "per_client_19k": 155200,
+   "note": "无证明元素（不 sound）"
+  },
+  "field_ident": {
+   "bytes_per_query": 0,
+   "per_client_19k": 155200,
+   "note": "γ 由 a 导出，0 额外承诺元素"
+  },
+  "c3_teich (本构造)": {
+   "bytes_per_query": 16,
+   "per_client_19k": 459200,
+   "note": "(ω, τ̃) 两承诺元素 × 8B limb；a 在上传中已计"
+  },
+  "coord_split": {
+   "bytes_per_query": 0,
+   "per_client_19k": 155200,
+   "note": "坐标由 a 导出，0 额外承诺元素"
+  },
+  "bitdecomp": {
+   "bytes_per_query": 62,
+   "per_client_19k": 1333200,
+   "note": "62 个 Boolean 承诺按 1B 计（bit 打包前）"
+  }
+ },
+ "curve": [
+  [
+   1000,
+   99200
+  ],
+  [
+   4000,
+   159200
+  ],
+  [
+   7900,
+   237200
+  ],
+  [
+   16000,
+   399200
+  ],
+  [
+   19000,
+   459200
+  ],
+  [
+   62000,
+   1319200
+  ],
+  [
+   273000,
+   5539200
+  ],
+  [
+   818000,
+   16439200
+  ]
+ ],
+ "crossover_dim": 3960,
+ "acorn_mb": [
+  5.68,
+  11.2,
+  77.97,
+  29.13
+ ],
+ "rofl_mb": [
+  4.5,
+  14.2,
+  62.4,
+  186.6
+ ]
+}

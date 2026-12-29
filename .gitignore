@@ -1,0 +1,27 @@
+# Compiled binaries & build artifacts
+bin/
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Lean 4 build cache
+lean/.lake/
+
+# Downloaded datasets (auto-fetched into data/ when running MNIST/CIFAR-10 scripts)
+data/
+
+# Generated draft reports/SVGs (archived JSON results remain tracked)
+results/*.md
+results/fig/

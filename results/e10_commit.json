@@ -1,0 +1,41 @@
+{
+ "self_test": "RFC 8032 测试 1/2 公钥 ✓ + 曲线方程 ✓",
+ "cross_check_msm_naive": true,
+ "binding_tamper_detected": true,
+ "hiding_distinct": 200,
+ "chunk_pairs": 512,
+ "bench": {
+  "19000": {
+   "chunks": 38,
+   "decompose_s": 0.06676340000194614,
+   "msm_s": 1.7923661999993783,
+   "commit_bytes": 2432,
+   "open_bytes": 152000,
+   "msm_ms_per_q": 0.09433506315786203
+  },
+  "62000": {
+   "chunks": 122,
+   "decompose_s": 0.21587459999864222,
+   "msm_s": 5.771824999999808,
+   "commit_bytes": 7808,
+   "open_bytes": 496000,
+   "msm_ms_per_q": 0.09309395161290013
+  },
+  "273000": {
+   "chunks": 534,
+   "decompose_s": 0.9866304999995918,
+   "msm_s": 25.023119600002246,
+   "commit_bytes": 34176,
+   "open_bytes": 2184000,
+   "msm_ms_per_q": 0.09165977875458697
+  },
+  "818000": {
+   "chunks": 1598,
+   "decompose_s": 2.833606200001668,
+   "msm_s": 75.62925399999949,
+   "commit_bytes": 102272,
+   "open_bytes": 6544000,
+   "msm_ms_per_q": 0.0924563007334957
+  }
+ }
+}
